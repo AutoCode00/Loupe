@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loupe · Look closer before you buy, sell or lend</title>
+<meta name="claude:search" content="Loupe, a product site and web app for condition reports. A visitor moves a loupe over a worn 3D-rendered watch to find seven marks, reads a sample report with zoomable photos and numbered pins, compares two dates with a slider, and can start a report with their own photos. Pale paper look, ink type, one red.">
+<meta name="description" content="Loupe turns close-up photos into a dated condition report on BOT Chain, mark by mark.">
+<meta name="theme-color" content="#f4f4f2">
+<meta property="og:title" content="Loupe · Take a closer look">
+<meta property="og:description" content="Close-up photos in, a dated condition report on BOT Chain out. Mark by mark.">
+<meta property="og:image" content="%VITE_SITE%%BASE_URL%img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml">
+<style>
+body{margin:0;background:#f4f4f2}
+#load{position:fixed;inset:0;z-index:100;color:#f4f4f2;font:12px 'IBM Plex Mono',monospace;overflow:hidden}
+#load .bg{position:absolute;inset:0;background:#121214}
+#load .dot{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px;border-radius:50%;background:#ff3e3e;transform:scale(.045);will-change:transform}
+#load p{position:absolute;margin:0;left:28px;bottom:26px}#load .say{font:500 clamp(44px,7vw,104px)/.95 'Bricolage Grotesque Variable',sans-serif;letter-spacing:-.04em;bottom:52px}
+#load .n{left:auto;right:28px}#load .c{top:26px;bottom:auto}
+</style>
+</head>
+<body>
+<div id="load" aria-hidden="true"><div class="bg"></div><div class="dot"></div><p class="say">Look closer.</p><p class="c">x 0720 y 0450</p><p class="n">000%</p></div>
+<div id="root"></div>
+<noscript><p style="padding:40px;font:18px sans-serif">Loupe needs JavaScript to read reports from BOT Chain.</p></noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

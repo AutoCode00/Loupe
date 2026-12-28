@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "loupe",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  // No id: wrangler creates the namespace on the first deploy.
+  "kv_namespaces": [{ "binding": "STORE" }],
+  "ratelimits": [
+    { "name": "LOOK_LIMIT", "namespace_id": "6771", "simple": { "limit": 12, "period": 60 } },
+    { "name": "UPLOAD_LIMIT", "namespace_id": "6772", "simple": { "limit": 40, "period": 60 } }
+  ],
+  // Comma-separated sites allowed to call the worker. Add your domain before going live.
+  "vars": { "ALLOWED_ORIGINS": "http://localhost:5173,http://localhost:4173" }
+  // Secret: npx wrangler secret put ANTHROPIC_API_KEY
+}
